@@ -1,16 +1,36 @@
-## Hi there 👋
+# 👋 Hi, I'm Mohammed Nouman  
 
-<!--
-**mohammednouman555/mohammednouman555** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 A Computer Science Engineering student passionate about coding, problem-solving, and building impactful software solutions.  
+💻 I enjoy learning new technologies and applying my skills to real-world projects.  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tech Stack  
+- **Languages:** C | Python | Java  
+- **Version Control:** Git & GitHub  
+- **Focus Areas:** Problem Solving, Software Development, Algorithms, System Design  
+
+---
+
+## 📂 Projects  
+
+- 🤖 **AI Mental Health Chat Bot**  
+  *A web application that recognizes the mental health of a person by auditing conversations.*  
+  🔗 [View Project](#) *(link will be updated once uploaded)*  
+
+---
+
+## 📬 Contact Me  
+- **LinkedIn:** [Mohammed Nouman](https://www.linkedin.com/in/mohammed-nouman-2a8989343)  
+- **Email:** mohammednouman555@gmail.com  
+
+---
+
+## 📊 GitHub Stats  
+![Nouman’s GitHub stats](https://github-readme-stats.vercel.app/api?username=mohammednouman555&show_icons=true&theme=tokyonight)  
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=mohammednouman555&layout=compact&theme=tokyonight)  
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=mohammednouman555&theme=tokyonight)  
+
+---
+
+✨ Always eager to learn, collaborate, and contribute to meaningful projects!  
