@@ -25,6 +25,10 @@
 - **Email:** mohammednouman555@gmail.com  
 
 ---
+## Bio
+- **Personal Portfolio:** https://mohammednouman555.github.io/Portfolio/
+
+---
 
 ## 📊 GitHub Stats  
 ![Nouman’s GitHub stats](https://github-readme-stats.vercel.app/api?username=mohammednouman555&show_icons=true&theme=tokyonight)  
